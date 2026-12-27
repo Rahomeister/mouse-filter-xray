@@ -1,8 +1,8 @@
-# Normalize line endings to LF
 * text=auto eol=lf
 
-# Export only addons/mouse_filter_xray/ in Asset Library ZIP archives
-* export-ignore
-/addons -export-ignore
-/addons/mouse_filter_xray -export-ignore
-/addons/mouse_filter_xray/** -export-ignore
+# Exclude non-addon files from Asset Library ZIP archives
+/.* export-ignore
+/demo export-ignore
+/LICENSE export-ignore
+/README.md export-ignore
+/project.godot export-ignore
