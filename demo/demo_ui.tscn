@@ -29,7 +29,7 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="MenuPanel" type="PanelContainer" parent="CenterContainer" unique_id=652248723]
-custom_minimum_size = Vector2(360, 0)
+custom_minimum_size = Vector2(384, 0)
 layout_mode = 2
 mouse_filter = 1
 
@@ -44,7 +44,7 @@ theme_override_constants/margin_bottom = 24
 [node name="MenuVBox" type="VBoxContainer" parent="CenterContainer/MenuPanel/MarginContainer" unique_id=57422598]
 layout_mode = 2
 mouse_filter = 2
-theme_override_constants/separation = 12
+theme_override_constants/separation = 16
 
 [node name="TitleLabel" type="Label" parent="CenterContainer/MenuPanel/MarginContainer/MenuVBox" unique_id=1155436504]
 layout_mode = 2
@@ -53,7 +53,9 @@ text = "Main Menu"
 horizontal_alignment = 1
 
 [node name="SubtitleLabel" type="Label" parent="CenterContainer/MenuPanel/MarginContainer/MenuVBox" unique_id=1204777600]
+custom_minimum_size = Vector2(336, 0)
 layout_mode = 2
+theme_override_font_sizes/font_size = 14
 text = "Enable Mouse X-Ray in the 2D toolbar to spot the invisible click blocker over Play."
 horizontal_alignment = 1
 autowrap_mode = 2
@@ -80,10 +82,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -195.0
-offset_top = -22.0
-offset_right = 185.0
-offset_bottom = 36.0
+offset_left = -208.0
+offset_top = -27.0
+offset_right = 208.0
+offset_bottom = 25.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(1, 1, 1, 0)

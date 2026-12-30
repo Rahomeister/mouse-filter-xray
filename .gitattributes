@@ -2,6 +2,7 @@
 
 # Exclude non-addon files from Asset Library ZIP archives
 /.* export-ignore
+/assets export-ignore
 /demo export-ignore
 /LICENSE export-ignore
 /README.md export-ignore
